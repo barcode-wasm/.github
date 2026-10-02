@@ -16,6 +16,8 @@
 |-----------------|-----------|-----------------|------|
 | **HTML + JavaScript** | [📂 html](https://github.com/barcode-wasm/html) | [⬇ ZIP](https://codeload.github.com/barcode-wasm/html/zip/refs/heads/main) | HTMLファイル1つで動作 |
 | **TypeScript + Vite** | [📂 typescript](https://github.com/barcode-wasm/typescript) | [⬇ ZIP](https://codeload.github.com/barcode-wasm/typescript/zip/refs/heads/main) | モダンな開発環境向け |
+| **Go** | [📂 go](https://github.com/barcode-wasm/go) | `go get github.com/barcode-wasm/go@v1.2.0` | Go から使うライブラリ（Node.js が必要） |
+| **Swift** | [📂 swift](https://github.com/barcode-wasm/swift) | Swift Package Manager（1.2.0） | macOS・Linux の Swift から使うライブラリ（Node.js が必要） |
 
 ---
 
